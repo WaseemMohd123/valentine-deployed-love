@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>He Didn't Buy Flowers, He Deployed Love 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Effects -->
+    <div class="background-effects">
+        <div class="gradient-glow"></div>
+        <div class="vignette"></div>
+    </div>
+    
+    <!-- Confetti Container -->
+    <canvas id="confettiCanvas"></canvas>
+    
+    <!-- Scene 1: Landing -->
+    <section id="scene1" class="scene active">
+        <div class="container">
+            <div class="text-content">
+                <h1 id="greeting" class="typing-text"></h1>
+                <p id="subtitle" class="typing-text"></p>
+            </div>
+            <button id="openBtn" class="glow-btn hidden">Open 💌</button>
+        </div>
+    </section>
+
+    <!-- Scene 2: Emotional Reveal -->
+    <section id="scene2" class="scene">
+        <div class="floating-hearts">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+        <div class="container">
+            <div class="text-content">
+                <p id="reveal-text-1" class="typing-text reveal-text"></p>
+                <p id="reveal-text-2" class="typing-text reveal-text"></p>
+            </div>
+            <button id="runCodeBtn" class="glow-btn hidden">Run the Code ▶️</button>
+        </div>
+    </section>
+
+    <!-- Scene 3: Code Execution -->
+    <section id="scene3" class="scene">
+        <div class="container">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <div class="terminal-title">love.exe</div>
+                </div>
+                <div class="terminal-body">
+                    <div id="console" class="console-output"></div>
+                    <div class="cursor-blink"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 4: Final Reveal -->
+    <section id="scene4" class="scene">
+        <div class="container">
+            <div class="heart-container">
+                <div class="beating-heart">❤️</div>
+            </div>
+            <h1 class="final-message">Will you be my Valentine? ❤️</h1>
+            
+            <div class="choice-container">
+                <div class="buttons-wrapper">
+                    <button id="yesBtn" class="choice-btn yes-btn">Yes 💖</button>
+                    <button id="noBtn" class="choice-btn no-btn">No 🙈</button>
+                </div>
+                <p id="teasingMessage" class="teasing-message"></p>
+            </div>
+        </div>
+        
+        <!-- Music Control -->
+        <div class="music-control">
+            <button id="musicToggle" class="music-btn" title="Play romantic tone">
+                🔇
+            </button>
+        </div>
+    </section>
+
+    <!-- Scene 4.5: Celebration -->
+    <section id="celebration" class="scene">
+        <div class="floating-hearts celebration-hearts">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+        <div class="container">
+            <div class="celebration-content">
+                <div class="big-beating-heart">❤️</div>
+                <h1 class="celebration-message">Yayyy! You just made my world brighter ✨</h1>
+                <p class="celebration-subtitle">Love successfully deployed ❤️</p>
+                <button id="personalizeBtn" class="glow-btn">Continue ✨</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 5: Personalization -->
+    <section id="scene5" class="scene">
+        <div class="container">
+            <div class="personalization-card">
+                <h2>Make it personal ✨</h2>
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="nameInput" 
+                        placeholder="Enter your name"
+                        class="name-input"
+                    >
+                    <button id="generateBtn" class="glow-btn">Generate Message</button>
+                </div>
+                <div id="personalMessage" class="personal-message hidden">
+                    <div class="message-content">
+                        <p id="generatedText"></p>
+                    </div>
+                    <button id="shareBtn" class="share-btn">Share 💫</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
